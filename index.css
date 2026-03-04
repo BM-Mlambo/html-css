@@ -1,0 +1,23 @@
+h1{
+    color: blue;
+    text-align: center;
+    font-size: 50px;
+    
+}
+.dev-one{
+    color: grey;
+    text-align: center;
+    font-style: italic;
+
+}
+#btn{
+    background-color: aquamarine;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    
+}
+#btn:hover{
+    background-color: brown;
+}
